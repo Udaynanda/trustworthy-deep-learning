@@ -1,0 +1,18 @@
+{
+  "ece_reduction": {
+    "baseline_ece": 0.030891064849495907,
+    "ensemble_ece": 0.020129792228341083,
+    "reduction_percent": 34.836198342739976
+  },
+  "ood_detection": {
+    "precision_at_95": 0.6063313760531018,
+    "recall": 0.95,
+    "auroc": 0.604275715
+  },
+  "selective_prediction": {
+    "overall_accuracy": 0.77,
+    "selective_accuracy_70": 0.8828571428571429,
+    "rejected_accuracy_30": 0.5066666666666667,
+    "improvement_percent": 14.656771799628945
+  }
+}

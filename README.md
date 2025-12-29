@@ -73,6 +73,9 @@ True Bayesian neural networks require computing intractable posterior distributi
 │   └── visualization.py      # Plotting utilities
 ├── scripts/
 │   └── run_uncertainty_analysis.slurm # Complete training pipeline
+├── results/
+│   ├── comparison_metrics.json # Performance comparison across methods
+│   └── validation_metrics.json # Uncertainty quantification validation
 ├── train.py                  # Main training script
 ├── evaluate.py               # Evaluation and uncertainty quantification
 ├── analyze_results.py        # Comprehensive comparison
@@ -81,7 +84,7 @@ True Bayesian neural networks require computing intractable posterior distributi
 └── prepare_data.py           # Data preparation
 ```
 
-**Note**: The `checkpoints/`, `logs/`, `results/`, and `data/` directories are created during runtime. After execution, the `results/` folder will contain `comparison_metrics.json` and `validation_metrics.json` with experimental results. Model checkpoints and training logs are not included in the repository as they are environment-specific and can be regenerated.
+**Note**: The `checkpoints/`, `logs/`, and `data/` directories are created during runtime and are not included in the repository. The `results/` folder contains sample experimental results from our runs. Model checkpoints and training logs are environment-specific and can be regenerated.
 
 ## Usage
 

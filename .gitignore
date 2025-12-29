@@ -1,7 +1,6 @@
 # Data and model files
 data/
 checkpoints/
-results/
 logs/
 
 # Python
